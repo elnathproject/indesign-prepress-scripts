@@ -31,7 +31,9 @@ Alessandro Ciccarelli · [alessandrociccarelli.com](https://alessandrociccarelli
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+Copyright (C) 2026 Elnath Project.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version (GPL-3.0-or-later). It is distributed WITHOUT ANY WARRANTY. The full text is in [LICENSE](LICENSE).
 
 ---
 
@@ -68,4 +70,6 @@ Alessandro Ciccarelli · [alessandrociccarelli.com](https://alessandrociccarelli
 
 ## Licenza
 
-MIT, vedi [LICENSE](LICENSE).
+Copyright (C) 2026 Elnath Project.
+
+Questo programma è software libero: si può ridistribuire e modificare secondo i termini della GNU General Public License pubblicata dalla Free Software Foundation, versione 3 o (a scelta) qualsiasi versione successiva (GPL-3.0-or-later). È distribuito SENZA ALCUNA GARANZIA. Il testo completo è in [LICENSE](LICENSE).
